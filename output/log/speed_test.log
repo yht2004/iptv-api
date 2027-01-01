@@ -1,9 +1,4 @@
 Name: 自定义频道名称1, URL: https://xxx.m3u8, From: local, IPv_Type: ipv4, Location: None, ISP: None, Date: None, Delay: -1 ms, Speed: 0.00 M/s, Resolution: None
-Name: CCTV-4, URL: http://204.12.221.218:8181/3m1080p/cctv4hd.m3u8, From: subscribe, IPv_Type: ipv4, Location: 美国-密苏里州-杰克逊县, ISP: WholeSale互联网股份有限公司, Date: None, Delay: 523 ms, Speed: 7.40 M/s, Resolution: 1920x1080
-Name: CCTV-4, URL: http://116.52.173.24:1234/631780421, From: subscribe, IPv_Type: ipv4, Location: 中国-云南-昆明, ISP: 电信, Date: None, Delay: 1819 ms, Speed: 0.99 M/s, Resolution: 1280x720
-Name: CCTV-4, URL: http://120.70.60.179:9901/tsfile/live/1012_1.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-新疆-伊犁哈萨克自治州, ISP: 电信, Date: None, Delay: 10705 ms, Speed: 0.20 M/s, Resolution: 1920x1080
-Name: CCTV-3, URL: http://45.192.97.170:8880/play/265869.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-香港, ISP: LARUS, Date: None, Delay: 790 ms, Speed: 0.00 M/s, Resolution: 1920x1080
-Name: CCTV-5, URL: https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-河北-廊坊, ISP: 联通, Date: None, Delay: 9168 ms, Speed: 1.00 M/s, Resolution: 1920x1080
-Name: CCTV-3, URL: http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0, From: subscribe, IPv_Type: ipv4, Location: 中国-福建-福州, ISP: 联通, Date: None, Delay: 10092 ms, Speed: 0.07 M/s, Resolution: None
-Name: CCTV-5, URL: http://60.187.245.80:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0, From: subscribe, IPv_Type: ipv4, Location: 中国-浙江-绍兴, ISP: 电信, Date: None, Delay: 10093 ms, Speed: 0.03 M/s, Resolution: None
-Name: CCTV-5, URL: http://120.70.60.179:9901/tsfile/live/1013_1.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-新疆-伊犁哈萨克自治州, ISP: 电信, Date: None, Delay: 10741 ms, Speed: 0.55 M/s, Resolution: None
+Name: CCTV-4, URL: http://204.12.221.218:8181/3m1080p/cctv4hd.m3u8, From: subscribe, IPv_Type: ipv4, Location: 美国-密苏里州-杰克逊县, ISP: WholeSale互联网股份有限公司, Date: None, Delay: 313 ms, Speed: 12.80 M/s, Resolution: 1920x1080
+Name: CCTV-3, URL: http://45.192.97.170:8880/play/265869.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-香港, ISP: LARUS, Date: None, Delay: 2541 ms, Speed: 1.61 M/s, Resolution: 1920x1080
+Name: CCTV-5, URL: https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8, From: subscribe, IPv_Type: ipv4, Location: 中国-河北-廊坊, ISP: 联通, Date: None, Delay: 2662 ms, Speed: 1.56 M/s, Resolution: 1920x1080
